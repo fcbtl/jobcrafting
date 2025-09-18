@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>今の仕事を面白くし、エンゲージメントを高める「ジョブ・クラフティング研修」</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap');
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background-color: #f8f9fa;
+            margin: 0;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+        }
+        header {
+            background-color: #004d40;
+            color: #fff;
+            text-align: center;
+            padding: 80px 20px;
+        }
+        header h1 {
+            font-size: 2.8em;
+            margin: 0;
+            letter-spacing: 2px;
+        }
+        header p {
+            font-size: 1.4em;
+            margin-top: 10px;
+            font-weight: 300;
+        }
+        .section {
+            padding: 60px 20px;
+        }
+        .section-light {
+            background-color: #fff;
+        }
+        .section-dark {
+            background-color: #e9ecef;
+        }
+        h2 {
+            font-size: 2em;
+            color: #004d40;
+            text-align: center;
+            margin-bottom: 40px;
+            position: relative;
+        }
+        h2::after {
+            content: '';
+            width: 60px;
+            height: 3px;
+            background-color: #00796b;
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        .intro-text, .problem-text {
+            text-align: center;
+            font-size: 1.1em;
+            margin-bottom: 30px;
+        }
+        .problem-list {
+            list-style: none;
+            padding: 0;
+            text-align: left;
+            margin-bottom: 40px;
+        }
+        .problem-list li {
+            background-color: #fff;
+            margin-bottom: 20px;
+            padding: 25px;
+            border-left: 5px solid #d32f2f;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+        .problem-list h3 {
+            margin-top: 0;
+            color: #d32f2f;
+            font-size: 1.2em;
+        }
+        .solution-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+        .solution-item {
+            flex: 1 1 250px;
+            background-color: #f1f8e9;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        .solution-item:hover {
+            transform: translateY(-5px);
+        }
+        .solution-item h3 {
+            color: #558b2f;
+            font-size: 1.3em;
+            margin-bottom: 10px;
+        }
+        .solution-item p {
+            font-size: 1em;
+            color: #555;
+        }
+        .program-features {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            list-style: none;
+            padding: 0;
+        }
+        .feature-item {
+            position: relative;
+            text-align: left;
+            padding: 20px;
+            width: 100%;
+            max-width: 600px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            margin-bottom: 20px;
+        }
+        .feature-item h3 {
+            font-size: 1.5em;
+            color: #00796b;
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+        .testimonials {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+        .testimonial-card {
+            flex: 1 1 400px;
+            background-color: #fff;
+            padding: 25px;
+            border-left: 5px solid #00796b;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+            font-style: italic;
+        }
+        .pricing-table {
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            padding: 30px;
+            text-align: center;
+        }
+        .pricing-table h3 {
+            font-size: 1.8em;
+            color: #004d40;
+        }
+        .price-value {
+            font-size: 2.5em;
+            font-weight: bold;
+            color: #d32f2f;
+            margin: 10px 0;
+        }
+        .cta-button {
+            display: inline-block;
+            background-color: #00796b;
+            color: #fff;
+            padding: 15px 30px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2em;
+            transition: background-color 0.3s;
+            margin-top: 30px;
+        }
+        .cta-button:hover {
+            background-color: #004d40;
+        }
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: #333;
+            color: #fff;
+            font-size: 0.9em;
+        }
+        footer a {
+            color: #fff;
+            text-decoration: none;
+        }
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+            header p {
+                font-size: 1.2em;
+            }
+            h2 {
+                font-size: 1.8em;
+            }
+            .step-item::after {
+                bottom: -20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>今の仕事を面白くし、エンゲージメントを高める</h1>
+            <p>「ジョブ・クラフティング研修」</p>
+        </div>
+    </header>
+
+    <div class="section section-light">
+        <div class="container">
+            <h2>こんなお悩みはありませんか？</h2>
+            <div class="intro-text">
+                <p>若手社員の**早期離職**や**モチベーション低下**は、多くの企業が直面する課題です。</p>
+                <p>この研修は、業務に意義を見出せず悩む若手社員から、チームのエンゲージメントを高めたい管理職まで、幅広い方々の課題を解決します。</p>
+            </div>
+            <ul class="problem-list">
+                <li>
+                    <h3>業務に意義を見出せず、早期離職につながる</h3>
+                    <p>全体像や顧客への価値を実感できず、「自分の成長につながらない」と感じ、退職を考えるケースが増えています。</p>
+                </li>
+                <li>
+                    <h3>希望外配属で、モチベーションやパフォーマンスが低下する</h3>
+                    <p>自身のキャリアビジョンや興味・強みと業務の接点が見つからず、意欲を失ってしまうことがあります。</p>
+                </li>
+                <li>
+                    <h3>1on1を行っても、主体性や前向きな行動につながりにくい</h3>
+                    <p>「相談することがない」「聞かれたことに答えるだけ」で終わり、成長やチャレンジに結びつかないケースが少なくありません。</p>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section section-dark">
+        <div class="container">
+            <h2>ジョブ・クラフティングとは何か？</h2>
+            <div class="intro-text">
+                <p>それは、<strong>「仕事を手づくりする力」</strong>です。同じ業務でも、個人の強みや価値観、情熱に合わせて工夫することで、仕事に対する意味や目的を再構築するスキルを指します。</p>
+            </div>
+            <div class="solution-list">
+                <div class="solution-item">
+                    <h3>プロセスのクラフティング</h3>
+                    <p>業務プロセスを工夫・改善し、効率を高めます。</p>
+                </div>
+                <div class="solution-item">
+                    <h3>関係のクラフティング</h3>
+                    <p>社内外の関係者との繋がりを強化し、業務の幅を広げます。</p>
+                </div>
+                <div class="solution-item">
+                    <h3>意味のクラフティング</h3>
+                    <p>自分の仕事が持つ社会的意義や価値を再認識します。</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section section-light">
+        <div class="container">
+            <h2>研修内容・特徴</h2>
+            <div class="intro-text">
+                <p>本研修は、**「行動変容」**に重点を置いた実践的なプログラムです。</p>
+            </div>
+            <ul class="program-features">
+                <li class="feature-item">
+                    <h3>事前課題で自己理解を深める</h3>
+                    <p>適性検査受験と基礎的なインプット・自身の振り返りを通して、当日のディスカッションをより有意義なものにします。</p>
+                </li>
+                <li class="feature-item">
+                    <h3>実践的なグループディスカッション</h3>
+                    <p>知識のインプットに時間をかけず、参加者同士の相互アドバイスを中心に、具体的な行動への落とし込みを促します。</p>
+                </li>
+                <li class="feature-item">
+                    <h3>適性検査との連動</h3>
+                    <p>個々人の特性に合わせたフィードバックを行い、研修で得た気づきを職場での実践に繋げます。</p>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section section-dark">
+        <div class="container">
+            <h2>受講者の声</h2>
+            <div class="testimonials">
+                <div class="testimonial-card">
+                    <p>「日常に忙殺されて、仕事の意味、意義を忘れていました。今回の研修で立ち止まって再解釈でき、もっと、社会、顧客の役に立ちたいと純粋に思いました。」</p>
+                </div>
+                <div class="testimonial-card">
+                    <p>「他人の仕事の工夫を聞き、自分にももっとできることがあると気づきました。仕事に対する前向きな気持ちが湧いてきました。」</p>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 30px;">
+                <p><strong>満足度 4.55/5.0</strong>（124名回答）</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="section section-light">
+        <div class="container">
+            <h2>料金</h2>
+            <div class="pricing-table">
+                <h3>研修標準プラン</h3>
+                <p class="price-value">350,000円/回</p>
+                <p>※別途、適性検査「Q1」受検費用（2,000円/名）</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="section section-dark">
+        <div class="container" style="text-align: center;">
+            <h2>お問い合わせ</h2>
+            <p>若手社員の定着率向上、組織全体の活性化にお悩みでしたら、お気軽にご相談ください。</p>
+            <a href="mailto:contact@find-c.co.jp" class="cta-button">詳細・お見積もりはこちら</a>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 株式会社ファインド・シー</p>
+            <p><a href="#">プライバシーポリシー</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>
